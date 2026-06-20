@@ -22,20 +22,20 @@ const translations = {
         
         currency: "บาท",
         
-        menu_title_1: "นมสดร้อนต้นตำรับ",
-        menu_desc_1: "นมสดแท้ 100% สตรีมร้อนจนได้ฟองนมนุ่มละมุน ดื่มง่าย อุ่นท้อง เหมาะสำหรับเริ่มต้นวันใหม่หรือผ่อนคลายยามค่ำคืน",
-        menu_title_2: "นมสดเย็นรสหวานละมุน",
-        menu_desc_2: "นมสดแท้แช่เย็นเจี๊ยบ ปรุงความหวานกลมกล่อมกำลังดี ดับร้อนได้อย่างยอดเยี่ยม หอมกลิ่นนมโคแท้เด่นชัด",
-        menu_title_3: "ปังปิ้งเนยนมน้ำตาล",
-        menu_desc_3: "ขนมปังแผ่นหนานุ่มปิ้งบนเตาถ่านจนได้ผิวนอกที่กรอบหอม ทาเนยแท้ชุ่มๆ ราดนมข้นหวานและโรยน้ำตาล อร่อยแบบคลาสสิก",
-        menu_title_4: "ปังเย็นช็อกโกแลตเข้มข้น",
-        menu_desc_4: "น้ำแข็งไสเกล็ดหิมะปั่นรสช็อกโกแลตเข้มข้น ท็อปปิ้งด้วยผงช็อกโกแลตภูเขาไฟ ขนมปังกรุบกรอบ และราดซอสช็อกโกแลตเยิ้มๆ",
-        menu_title_5: "ปังปิ้งสังขยาใบเตยสด",
-        menu_desc_5: "ขนมปังเตาถ่านกรอบนอกนุ่มใน ราดด้วยซอสสังขยาใบเตยสูตรกวนเองของทางร้าน หอมกลิ่นใบเตยแท้ รสชาติหวานมันลงตัว",
-        menu_title_6: "ปังภูเขาไฟไมโล",
-        menu_desc_6: "น้ำแข็งไสนมสดรสกลมกล่อม ราดด้วยนมข้นหวานและผงไมโลแบบจัดเต็ม พร้อมขนมปังเต๋าชิ้นพอดีคำด้านล่าง ทานเพลินเคี้ยวสนุก",
-        menu_title_7: "สตรอว์เบอร์รีนมสดเย็น",
-        menu_desc_7: "ซอสสตรอว์เบอร์รีเข้มข้นสูตรโฮมเมดที่มีเนื้อผลไม้เน้นๆ เลเยอร์ชั้นล่างสุด ราดทับด้วยนมสดแท้รสจืดเย็นจัด สดชื่นเปรี้ยวหวานลงตัว",
+        menu_title_1: "ปังปิ้งราดช็อกโกแลต",
+        menu_desc_1: "ขนมปังแผ่นหนานุ่มปิ้งจนร้อนกรอบนอกนุ่มใน ราดด้วยซอสช็อกโกแลตเข้มข้นลายตารางแสนอร่อย ทานง่ายอร่อยเต็มคำ",
+        menu_title_2: "ชุดของทอดทานเล่น (นักเก็ต & เกี๊ยวซ่า)",
+        menu_desc_2: "ของว่างทานเล่นยอดนิยม นักเก็ตไก่เนื้อแน่นทอดจนสีเหลืองทองกรอบอร่อย คู่กับเกี๊ยวซ่าทอดรสกลมกล่อม เสิร์ฟพร้อมซอสจิ้มสูตรเด็ด",
+        menu_title_3: "ปังปิ้งแยมส้ม & นมร้อนสูตรเด็ด",
+        menu_desc_3: "ขนมปังปิ้งทาแยมส้มรสหวานอมเปรี้ยวชุ่มฉ่ำ ทานคู่กับนมสดร้อนกลมกล่อมสูตรเฉพาะในแก้วเปรมนมสดสุดคลาสสิก",
+        menu_title_4: "ชุดปังเย็นโกโก้ & ปังปิ้งเนยนม",
+        menu_desc_4: "ปังเย็นเกล็ดหิมะโกโก้เข้มข้นท็อปปิ้งด้วยคอนเฟลกและเวเฟอร์ เสิร์ฟคู่กับขนมปังปิ้งราดเนยและนมข้นหวานเยิ้มๆ สุดลงตัว",
+        menu_title_5: "เฟรนช์ฟรายส์ทอดร้อนๆ",
+        menu_desc_5: "มันฝรั่งทอดร้อนๆ สีเหลืองทอง กรอบนอกนุ่มใน โรยเกลือบางเบา เสิร์ฟพร้อมซอสมะเขือเทศ มายองเนส และซอสพริกคู่ใจ",
+        menu_title_6: "นมชมพูหวานเย็นสูตรเปรม",
+        menu_desc_6: "นมสดแท้ผสมน้ำหวานสีแดงเข้มข้น รสหวานหอมมันกลมกล่อมเย็นสดชื่นชื่นใจ เสิร์ฟในแก้วโหลแบรนด์เปรมนมสด",
+        menu_title_7: "ปังปิ้งเนยราดโอวัลตินช็อกโกแลต",
+        menu_desc_7: "ขนมปังปิ้งเนยชุ่มๆ โรยหน้าด้วยผงโอวัลตินช็อกโกแลตมอลต์แบบเน้นๆ สะใจ ราดทับด้วยซอสช็อกโกแลตแสนอร่อย",
         
         atmosphere_title: "บรรยากาศอบอุ่นในร้าน",
         atmosphere_subtitle: "สัมผัสกลิ่นอายคาเฟ่ไม้แสนสบาย เหมาะสำหรับเป็นแหล่งพบปะพูดคุยและพักผ่อนหย่อนใจ",
@@ -71,6 +71,9 @@ const translations = {
         
         contact_phone_label: "เบอร์โทรศัพท์",
         
+        contact_address_label: "ที่อยู่ร้าน",
+        contact_address_desc: "123/4 ถนนสุขุมวิท แขวงคลองเตย เขตคลองเตย กรุงเทพมหานคร 10110",
+        
         contact_loc_label: "สถานที่ตั้ง & ที่จอดรถ",
         contact_loc_desc1: "ตั้งอยู่ใจกลางเมือง เดินทางสะดวกสบาย",
         contact_loc_desc2: "มีพื้นที่จอดรถกว้างขวางรองรับฟรีสำหรับลูกค้า",
@@ -80,7 +83,15 @@ const translations = {
         map_suffix: "(Google Maps จำลองเพื่อความสมบูรณ์ในการแสดงผล)",
         
         footer_caption: "เปรมนมสด - อร่อย หอม มัน อบอุ่นทุกครั้งที่มาเยือน",
-        footer_copy: "© 2026 เปรมนมสด (Prem Fresh Milk). All Rights Reserved."
+        footer_copy: "© 2026 เปรมนมสด (Prem Fresh Milk). All Rights Reserved.",
+        
+        cart_title: "ตะกร้าสินค้าของคุณ",
+        cart_empty: "ไม่มีสินค้าในตะกร้า",
+        cart_total: "ยอดรวมทั้งหมด:",
+        cart_checkout_btn: "สั่งซื้อสินค้า",
+        modal_success_title: "สั่งซื้อสินค้าสำเร็จ! 🎉",
+        modal_success_desc: "ขอบคุณที่เลือกเปรมนมสด รายการสั่งซื้อจำลองของคุณได้รับการบันทึกแล้ว",
+        modal_close_btn: "ปิดหน้าต่าง"
     },
     en: {
         nav_home: "Home",
@@ -100,20 +111,20 @@ const translations = {
         
         currency: "THB",
         
-        menu_title_1: "Original Hot Fresh Milk",
-        menu_desc_1: "100% fresh milk steamed to create a smooth, velvety foam. Easy to drink and stomach-warming, perfect for starting the day or winding down at night.",
-        menu_title_2: "Iced Sweet Fresh Milk",
-        menu_desc_2: "Chilled fresh milk with just the right amount of sweetness. Extremely refreshing and highlighting the aromatic dairy flavor.",
-        menu_title_3: "Butter & Condensed Milk Toast",
-        menu_desc_3: "Thick slice of soft bread charcoal-toasted to a golden brown. Slathered with premium butter, sweetened condensed milk, and a sprinkle of sugar. A classic favorite.",
-        menu_title_4: "Rich Chocolate Shaved Ice",
-        menu_desc_4: "A mountain of finely shaved chocolate ice, loaded with Milo powder, crisp toasted bread cubes, and a heavy drizzle of rich chocolate syrup.",
-        menu_title_5: "Pandan Custard Charcoal Toast",
-        menu_desc_5: "Crispy charcoal-toasted bread topped with our house-made pandan custard sauce. Wonderfully fragrant with pandan leaf extract and not overly sweet.",
-        menu_title_6: "Milo Volcano Shaved Ice",
-        menu_desc_6: "Shaved fresh milk ice drizzled with condensed milk and a generous mountain of Milo powder, sitting on crispy toast cubes. A fun and delicious treat.",
-        menu_title_7: "Premium Iced Strawberry Milk",
-        menu_desc_7: "Rich home-made strawberry compote with real fruit chunks at the bottom, topped with ice-cold premium fresh milk. Perfectly sweet, tart, and refreshing.",
+        menu_title_1: "Chocolate Drizzled Toast",
+        menu_desc_1: "Thick slice of soft bread charcoal-toasted to a golden brown, drizzled with rich, decadent chocolate sauce.",
+        menu_title_2: "Fried Snack Combo (Nuggets & Gyoza)",
+        menu_desc_2: "A popular crispy snack basket featuring golden chicken nuggets and savory deep-fried gyoza wontons, served with sweet chili dipping sauce.",
+        menu_title_3: "Orange Jam Toast & Hot Milk Combo",
+        menu_desc_3: "Golden charcoal-toasted bread slathered with sweet and tangy orange marmalade jam, served alongside a warm cup of signature hot fresh milk.",
+        menu_title_4: "Cocoa Shaved Ice & Butter-Milk Toast Set",
+        menu_desc_4: "The ultimate dessert combo: A large bowl of finely shaved cocoa ice loaded with cornflakes and chocolate wafers, paired with crispy butter-condensed milk toast.",
+        menu_title_5: "Hot Crispy French Fries",
+        menu_desc_5: "Crispy golden French fries lightly salted, served with a trio of delicious dipping sauces (ketchup, mayonnaise, and chili sauce).",
+        menu_title_6: "Prem's Signature Pink Milk (Nom Yen)",
+        menu_desc_6: "A refreshing Thai classic drink made of fresh premium milk mixed with sweet red syrup, creamy and aromatic, served in a signature mason jar.",
+        menu_title_7: "Ovaltine Chocolate Toast",
+        menu_desc_7: "Charcoal-toasted bread layered with rich butter, generously dusted with Ovaltine chocolate malt powder and drizzled with chocolate sauce.",
         
         atmosphere_title: "Warm Store Atmosphere",
         atmosphere_subtitle: "Immerse yourself in our cozy wooden cafe vibes, a perfect spot to meet up, chat, and relax.",
@@ -149,6 +160,9 @@ const translations = {
         
         contact_phone_label: "Phone Number",
         
+        contact_address_label: "Address",
+        contact_address_desc: "123/4 Sukhumvit Rd, Khlong Toei, Bangkok 10110",
+        
         contact_loc_label: "Location & Parking",
         contact_loc_desc1: "Located in the city center with easy access",
         contact_loc_desc2: "Spacious complimentary parking area available for customers",
@@ -158,11 +172,21 @@ const translations = {
         map_suffix: "(Mock Google Map for display purposes)",
         
         footer_caption: "Prem Fresh Milk - Delicious, rich, and warm in every visit.",
-        footer_copy: "© 2026 Prem Fresh Milk. All Rights Reserved."
+        footer_copy: "© 2026 Prem Fresh Milk. All Rights Reserved.",
+        
+        cart_title: "Your Shopping Cart",
+        cart_empty: "Your cart is empty",
+        cart_total: "Total Amount:",
+        cart_checkout_btn: "Place Order",
+        modal_success_title: "Order Placed Successfully! 🎉",
+        modal_success_desc: "Thank you for choosing Prem Fresh Milk. Your simulated order has been received.",
+        modal_close_btn: "Close Window"
     }
 };
 
 document.addEventListener('DOMContentLoaded', () => {
+    
+    let renderCart;
     
     // --- 2. Language Switcher Logic ---
     const langBtns = document.querySelectorAll('.lang-btn');
@@ -190,6 +214,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 btn.classList.remove('active');
             }
         });
+
+        // Rerender cart if initialized
+        if (typeof renderCart === 'function') {
+            renderCart();
+        }
     };
 
     langBtns.forEach(btn => {
@@ -383,5 +412,194 @@ document.addEventListener('DOMContentLoaded', () => {
     const carouselContainer = document.querySelector('.carousel-container');
     carouselContainer.addEventListener('mouseenter', () => clearInterval(autoSlideInterval));
     carouselContainer.addEventListener('mouseleave', startAutoSlide);
+
+    // --- 8. Interactive Shopping Cart Logic ---
+    let cart = JSON.parse(localStorage.getItem('premnomsod_cart')) || [];
+
+    // Elements
+    const cartToggleBtn = document.getElementById('cartToggleBtn');
+    const cartCloseBtn = document.getElementById('cartCloseBtn');
+    const cartDrawer = document.getElementById('cartDrawer');
+    const cartOverlay = document.getElementById('cartOverlay');
+    const cartItemsContainer = document.getElementById('cartItemsContainer');
+    const cartTotalPrice = document.getElementById('cartTotalPrice');
+    const cartBadge = document.getElementById('cartBadge');
+    const cartCheckoutBtn = document.getElementById('cartCheckoutBtn');
+    const successModal = document.getElementById('successModal');
+    const successCloseBtn = document.getElementById('successCloseBtn');
+
+    // Menu Item Data
+    const menuItemsData = {
+        menu_1: { nameTh: "ปังปิ้งราดช็อกโกแลต", nameEn: "Chocolate Drizzled Toast", price: 35, img: "เมนูร้าน/44318093_775478239458207_3282462492936110080_n.jpg" },
+        menu_2: { nameTh: "ชุดของทอดทานเล่น (นักเก็ต & เกี๊ยวซ่า)", nameEn: "Fried Snack Combo (Nuggets & Gyoza)", price: 45, img: "เมนูร้าน/44342331_775477832791581_5534039281854578688_n.jpg" },
+        menu_3: { nameTh: "ปังปิ้งแยมส้ม & นมร้อนสูตรเด็ด", nameEn: "Orange Jam Toast & Hot Milk Combo", price: 35, img: "เมนูร้าน/492412841_2527023350970345_4918805182070823305_n.jpg" },
+        menu_4: { nameTh: "ชุดปังเย็นโกโก้ & ปังปิ้งเนยนม", nameEn: "Cocoa Shaved Ice & Butter-Milk Toast Set", price: 69, img: "เมนูร้าน/492846847_2529634777375869_7035050521733813971_n.jpg" },
+        menu_5: { nameTh: "เฟรนช์ฟรายส์ทอดร้อนๆ", nameEn: "Hot Crispy French Fries", price: 40, img: "เมนูร้าน/492942909_2528367987502548_811911000064678643_n.jpg" },
+        menu_6: { nameTh: "นมชมพูหวานเย็นสูตรเปรม", nameEn: "Prem's Signature Pink Milk (Nom Yen)", price: 79, img: "เมนูร้าน/493473120_2528534147485932_1438962868243656304_n.jpg" },
+        menu_7: { nameTh: "ปังปิ้งเนยราดโอวัลตินช็อกโกแลต", nameEn: "Ovaltine Chocolate Toast", price: 55, img: "เมนูร้าน/493540617_2527023530970327_8570458719034524791_n.jpg" }
+    };
+
+    const saveCart = () => {
+        localStorage.setItem('premnomsod_cart', JSON.stringify(cart));
+    };
+
+    const updateCartBadge = () => {
+        const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+        cartBadge.textContent = totalItems;
+        if (totalItems > 0) {
+            cartBadge.style.display = 'flex';
+        } else {
+            cartBadge.style.display = 'none';
+        }
+    };
+
+    const openCart = () => {
+        cartDrawer.classList.add('active');
+        cartOverlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    };
+
+    const closeCart = () => {
+        cartDrawer.classList.remove('active');
+        cartOverlay.classList.remove('active');
+        document.body.style.overflow = '';
+    };
+
+    renderCart = () => {
+        if (!cartItemsContainer) return;
+        cartItemsContainer.innerHTML = '';
+        
+        if (cart.length === 0) {
+            cartItemsContainer.innerHTML = `
+                <div class="cart-empty-message">
+                    <i class="fa-solid fa-shopping-basket"></i>
+                    <p>${translations[currentLang].cart_empty || "ไม่มีสินค้าในตะกร้า"}</p>
+                </div>
+            `;
+            cartTotalPrice.textContent = '0';
+            return;
+        }
+
+        let total = 0;
+        cart.forEach(item => {
+            const itemTotal = item.price * item.quantity;
+            total += itemTotal;
+
+            const name = currentLang === 'th' ? item.nameTh : item.nameEn;
+
+            const itemHtml = `
+                <div class="cart-item">
+                    <img src="${item.img}" alt="${name}" class="cart-item-img">
+                    <div class="cart-item-details">
+                        <h4 class="cart-item-title">${name}</h4>
+                        <div class="cart-item-price">${item.price} ${translations[currentLang].currency}</div>
+                    </div>
+                    <div class="cart-item-control">
+                        <button class="cart-control-btn minus-btn" data-id="${item.id}"><i class="fa-solid fa-minus"></i></button>
+                        <span class="cart-item-qty">${item.quantity}</span>
+                        <button class="cart-control-btn plus-btn" data-id="${item.id}"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            `;
+            cartItemsContainer.insertAdjacentHTML('beforeend', itemHtml);
+        });
+
+        cartTotalPrice.textContent = total;
+
+        // Add control listeners
+        cartItemsContainer.querySelectorAll('.minus-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const id = btn.getAttribute('data-id');
+                changeQuantity(id, -1);
+            });
+        });
+
+        cartItemsContainer.querySelectorAll('.plus-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const id = btn.getAttribute('data-id');
+                changeQuantity(id, 1);
+            });
+        });
+    };
+
+    const changeQuantity = (id, amount) => {
+        const item = cart.find(i => i.id === id);
+        if (item) {
+            item.quantity += amount;
+            if (item.quantity <= 0) {
+                cart = cart.filter(i => i.id !== id);
+            }
+            saveCart();
+            updateCartBadge();
+            renderCart();
+        }
+    };
+
+    const addToCart = (id) => {
+        const itemData = menuItemsData[id];
+        if (!itemData) return;
+
+        const existingItem = cart.find(i => i.id === id);
+        if (existingItem) {
+            existingItem.quantity += 1;
+        } else {
+            cart.push({
+                id: id,
+                nameTh: itemData.nameTh,
+                nameEn: itemData.nameEn,
+                price: itemData.price,
+                img: itemData.img,
+                quantity: 1
+            });
+        }
+
+        saveCart();
+        updateCartBadge();
+        renderCart();
+        openCart();
+    };
+
+    // Event Listeners for Cart
+    cartToggleBtn.addEventListener('click', openCart);
+    cartCloseBtn.addEventListener('click', closeCart);
+    cartOverlay.addEventListener('click', closeCart);
+
+    // Bind Add Buttons
+    document.querySelectorAll('.btn-add-cart').forEach((btn) => {
+        const card = btn.closest('.menu-card');
+        const imgContainer = card.querySelector('.menu-img-container');
+        const menuId = imgContainer.getAttribute('data-menu-id');
+        
+        btn.addEventListener('click', (e) => {
+            e.stopPropagation(); // prevent opening lightbox
+            addToCart(menuId);
+        });
+    });
+
+    // Checkout button
+    cartCheckoutBtn.addEventListener('click', () => {
+        if (cart.length === 0) return;
+        
+        // Clear Cart
+        cart = [];
+        saveCart();
+        updateCartBadge();
+        renderCart();
+        closeCart();
+
+        // Show Success Modal
+        successModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    });
+
+    // Success Close Button
+    successCloseBtn.addEventListener('click', () => {
+        successModal.classList.remove('active');
+        document.body.style.overflow = '';
+    });
+
+    // Initialize Cart badge and drawer
+    updateCartBadge();
+    renderCart();
 
 });

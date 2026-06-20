@@ -30,8 +30,13 @@
                 </ul>
             </nav>
 
-            <!-- Language Switcher & Mobile Menu Trigger -->
+            <!-- Language Switcher, Cart Toggle & Mobile Menu Trigger -->
             <div class="nav-actions">
+                <button class="cart-toggle-btn" id="cartToggleBtn" aria-label="ตะกร้าสินค้า">
+                    <i class="fa-solid fa-shopping-basket"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+
                 <div class="lang-switcher">
                     <button class="lang-btn active" data-lang="th">TH</button>
                     <span class="lang-divider">/</span>
@@ -77,14 +82,14 @@
                 <!-- Menu Item 1 -->
                 <article class="menu-card">
                     <div class="menu-img-container" data-image="เมนูร้าน/44318093_775478239458207_3282462492936110080_n.jpg" data-menu-id="menu_1">
-                        <img src="เมนูร้าน/44318093_775478239458207_3282462492936110080_n.jpg" alt="นมสดร้อนต้นตำรับ" class="menu-img" loading="lazy">
+                        <img src="เมนูร้าน/44318093_775478239458207_3282462492936110080_n.jpg" alt="ปังปิ้งราดช็อกโกแลต" class="menu-img" loading="lazy">
                     </div>
                     <div class="menu-info">
-                        <h3 class="menu-title" data-i18n="menu_title_1">นมสดร้อนต้นตำรับ</h3>
-                        <p class="menu-desc" data-i18n="menu_desc_1">นมสดแท้ 100% สตรีมร้อนจนได้ฟองนมนุ่มละมุน ดื่มง่าย อุ่นท้อง เหมาะสำหรับเริ่มต้นวันใหม่หรือผ่อนคลายยามค่ำคืน</p>
+                        <h3 class="menu-title" data-i18n="menu_title_1">ปังปิ้งราดช็อกโกแลต</h3>
+                        <p class="menu-desc" data-i18n="menu_desc_1">ขนมปังแผ่นหนานุ่มปิ้งจนร้อนกรอบนอกนุ่มใน ราดด้วยซอสช็อกโกแลตเข้มข้นลายตารางแสนอร่อย ทานง่ายอร่อยเต็มคำ</p>
                         <div class="menu-footer">
                             <span class="menu-price">35 <span data-i18n="currency">บาท</span></span>
-                            <span class="btn btn-accent btn-sm"><i class="fa-solid fa-plus"></i></span>
+                            <button class="btn btn-accent btn-sm btn-add-cart" aria-label="เพิ่มลงตะกร้า"><i class="fa-solid fa-plus"></i></button>
                         </div>
                     </div>
                 </article>
@@ -92,14 +97,14 @@
                 <!-- Menu Item 2 -->
                 <article class="menu-card">
                     <div class="menu-img-container" data-image="เมนูร้าน/44342331_775477832791581_5534039281854578688_n.jpg" data-menu-id="menu_2">
-                        <img src="เมนูร้าน/44342331_775477832791581_5534039281854578688_n.jpg" alt="นมสดเย็นรสหวานละมุน" class="menu-img" loading="lazy">
+                        <img src="เมนูร้าน/44342331_775477832791581_5534039281854578688_n.jpg" alt="ชุดของทอดทานเล่น (นักเก็ต & เกี๊ยวซ่า)" class="menu-img" loading="lazy">
                     </div>
                     <div class="menu-info">
-                        <h3 class="menu-title" data-i18n="menu_title_2">นมสดเย็นรสหวานละมุน</h3>
-                        <p class="menu-desc" data-i18n="menu_desc_2">นมสดแท้แช่เย็นเจี๊ยบ ปรุงความหวานกลมกล่อมกำลังดี ดับร้อนได้อย่างยอดเยี่ยม หอมกลิ่นนมโคแท้เด่นชัด</p>
+                        <h3 class="menu-title" data-i18n="menu_title_2">ชุดของทอดทานเล่น (นักเก็ต & เกี๊ยวซ่า)</h3>
+                        <p class="menu-desc" data-i18n="menu_desc_2">ของว่างทานเล่นยอดนิยม นักเก็ตไก่เนื้อแน่นทอดจนสีเหลืองทองกรอบอร่อย คู่กับเกี๊ยวซ่าทอดรสกลมกล่อม เสิร์ฟพร้อมซอสจิ้มสูตรเด็ด</p>
                         <div class="menu-footer">
                             <span class="menu-price">45 <span data-i18n="currency">บาท</span></span>
-                            <span class="btn btn-accent btn-sm"><i class="fa-solid fa-plus"></i></span>
+                            <button class="btn btn-accent btn-sm btn-add-cart" aria-label="เพิ่มลงตะกร้า"><i class="fa-solid fa-plus"></i></button>
                         </div>
                     </div>
                 </article>
@@ -107,14 +112,14 @@
                 <!-- Menu Item 3 -->
                 <article class="menu-card">
                     <div class="menu-img-container" data-image="เมนูร้าน/492412841_2527023350970345_4918805182070823305_n.jpg" data-menu-id="menu_3">
-                        <img src="เมนูร้าน/492412841_2527023350970345_4918805182070823305_n.jpg" alt="ปังปิ้งเนยนมน้ำตาล" class="menu-img" loading="lazy">
+                        <img src="เมนูร้าน/492412841_2527023350970345_4918805182070823305_n.jpg" alt="ปังปิ้งแยมส้ม & นมร้อนสูตรเด็ด" class="menu-img" loading="lazy">
                     </div>
                     <div class="menu-info">
-                        <h3 class="menu-title" data-i18n="menu_title_3">ปังปิ้งเนยนมน้ำตาล</h3>
-                        <p class="menu-desc" data-i18n="menu_desc_3">ขนมปังแผ่นหนานุ่มปิ้งบนเตาถ่านจนได้ผิวนอกที่กรอบหอม ทาเนยแท้ชุ่มๆ ราดนมข้นหวานและโรยน้ำตาล อร่อยแบบคลาสสิก</p>
+                        <h3 class="menu-title" data-i18n="menu_title_3">ปังปิ้งแยมส้ม & นมร้อนสูตรเด็ด</h3>
+                        <p class="menu-desc" data-i18n="menu_desc_3">ขนมปังปิ้งทาแยมส้มรสหวานอมเปรี้ยวชุ่มฉ่ำ ทานคู่กับนมสดร้อนกลมกล่อมสูตรเฉพาะในแก้วเปรมนมสดสุดคลาสสิก</p>
                         <div class="menu-footer">
                             <span class="menu-price">35 <span data-i18n="currency">บาท</span></span>
-                            <span class="btn btn-accent btn-sm"><i class="fa-solid fa-plus"></i></span>
+                            <button class="btn btn-accent btn-sm btn-add-cart" aria-label="เพิ่มลงตะกร้า"><i class="fa-solid fa-plus"></i></button>
                         </div>
                     </div>
                 </article>
@@ -122,14 +127,14 @@
                 <!-- Menu Item 4 -->
                 <article class="menu-card">
                     <div class="menu-img-container" data-image="เมนูร้าน/492846847_2529634777375869_7035050521733813971_n.jpg" data-menu-id="menu_4">
-                        <img src="เมนูร้าน/492846847_2529634777375869_7035050521733813971_n.jpg" alt="ปังเย็นช็อกโกแลตเข้มข้น" class="menu-img" loading="lazy">
+                        <img src="เมนูร้าน/492846847_2529634777375869_7035050521733813971_n.jpg" alt="ชุดปังเย็นโกโก้ & ปังปิ้งเนยนม" class="menu-img" loading="lazy">
                     </div>
                     <div class="menu-info">
-                        <h3 class="menu-title" data-i18n="menu_title_4">ปังเย็นช็อกโกแลตเข้มข้น</h3>
-                        <p class="menu-desc" data-i18n="menu_desc_4">น้ำแข็งไสเกล็ดหิมะปั่นรสช็อกโกแลตเข้มข้น ท็อปปิ้งด้วยผงช็อกโกแลตภูเขาไฟ ขนมปังกรุบกรอบ และราดซอสช็อกโกแลตเยิ้มๆ</p>
+                        <h3 class="menu-title" data-i18n="menu_title_4">ชุดปังเย็นโกโก้ & ปังปิ้งเนยนม</h3>
+                        <p class="menu-desc" data-i18n="menu_desc_4">ปังเย็นเกล็ดหิมะโกโก้เข้มข้นท็อปปิ้งด้วยคอนเฟลกและเวเฟอร์ เสิร์ฟคู่กับขนมปังปิ้งราดเนยและนมข้นหวานเยิ้มๆ สุดลงตัว</p>
                         <div class="menu-footer">
                             <span class="menu-price">69 <span data-i18n="currency">บาท</span></span>
-                            <span class="btn btn-accent btn-sm"><i class="fa-solid fa-plus"></i></span>
+                            <button class="btn btn-accent btn-sm btn-add-cart" aria-label="เพิ่มลงตะกร้า"><i class="fa-solid fa-plus"></i></button>
                         </div>
                     </div>
                 </article>
@@ -137,14 +142,14 @@
                 <!-- Menu Item 5 -->
                 <article class="menu-card">
                     <div class="menu-img-container" data-image="เมนูร้าน/492942909_2528367987502548_811911000064678643_n.jpg" data-menu-id="menu_5">
-                        <img src="เมนูร้าน/492942909_2528367987502548_811911000064678643_n.jpg" alt="ปังปิ้งสังขยาใบเตยสด" class="menu-img" loading="lazy">
+                        <img src="เมนูร้าน/492942909_2528367987502548_811911000064678643_n.jpg" alt="เฟรนช์ฟรายส์ทอดร้อนๆ" class="menu-img" loading="lazy">
                     </div>
                     <div class="menu-info">
-                        <h3 class="menu-title" data-i18n="menu_title_5">ปังปิ้งสังขยาใบเตยสด</h3>
-                        <p class="menu-desc" data-i18n="menu_desc_5">ขนมปังเตาถ่านกรอบนอกนุ่มใน ราดด้วยซอสสังขยาใบเตยสูตรกวนเองของทางร้าน หอมกลิ่นใบเตยแท้ รสชาติหวานมันลงตัว</p>
+                        <h3 class="menu-title" data-i18n="menu_title_5">เฟรนช์ฟรายส์ทอดร้อนๆ</h3>
+                        <p class="menu-desc" data-i18n="menu_desc_5">มันฝรั่งทอดร้อนๆ สีเหลืองทอง กรอบนอกนุ่มใน โรยเกลือบางเบา เสิร์ฟพร้อมซอสมะเขือเทศ มายองเนส และซอสพริกคู่ใจ</p>
                         <div class="menu-footer">
                             <span class="menu-price">40 <span data-i18n="currency">บาท</span></span>
-                            <span class="btn btn-accent btn-sm"><i class="fa-solid fa-plus"></i></span>
+                            <button class="btn btn-accent btn-sm btn-add-cart" aria-label="เพิ่มลงตะกร้า"><i class="fa-solid fa-plus"></i></button>
                         </div>
                     </div>
                 </article>
@@ -152,14 +157,14 @@
                 <!-- Menu Item 6 -->
                 <article class="menu-card">
                     <div class="menu-img-container" data-image="เมนูร้าน/493473120_2528534147485932_1438962868243656304_n.jpg" data-menu-id="menu_6">
-                        <img src="เมนูร้าน/493473120_2528534147485932_1438962868243656304_n.jpg" alt="ปังภูเขาไฟไมโล" class="menu-img" loading="lazy">
+                        <img src="เมนูร้าน/493473120_2528534147485932_1438962868243656304_n.jpg" alt="นมชมพูหวานเย็นสูตรเปรม" class="menu-img" loading="lazy">
                     </div>
                     <div class="menu-info">
-                        <h3 class="menu-title" data-i18n="menu_title_6">ปังภูเขาไฟไมโล</h3>
-                        <p class="menu-desc" data-i18n="menu_desc_6">น้ำแข็งไสนมสดรสกลมกล่อม ราดด้วยนมข้นหวานและผงไมโลแบบจัดเต็ม พร้อมขนมปังเต๋าชิ้นพอดีคำด้านล่าง ทานเพลินเคี้ยวสนุก</p>
+                        <h3 class="menu-title" data-i18n="menu_title_6">นมชมพูหวานเย็นสูตรเปรม</h3>
+                        <p class="menu-desc" data-i18n="menu_desc_6">นมสดแท้ผสมน้ำหวานสีแดงเข้มข้น รสหวานหอมมันกลมกล่อมเย็นสดชื่นชื่นใจ เสิร์ฟในแก้วโหลแบรนด์เปรมนมสด</p>
                         <div class="menu-footer">
                             <span class="menu-price">79 <span data-i18n="currency">บาท</span></span>
-                            <span class="btn btn-accent btn-sm"><i class="fa-solid fa-plus"></i></span>
+                            <button class="btn btn-accent btn-sm btn-add-cart" aria-label="เพิ่มลงตะกร้า"><i class="fa-solid fa-plus"></i></button>
                         </div>
                     </div>
                 </article>
@@ -167,14 +172,14 @@
                 <!-- Menu Item 7 -->
                 <article class="menu-card">
                     <div class="menu-img-container" data-image="เมนูร้าน/493540617_2527023530970327_8570458719034524791_n.jpg" data-menu-id="menu_7">
-                        <img src="เมนูร้าน/493540617_2527023530970327_8570458719034524791_n.jpg" alt="สตรอว์เบอร์รีนมสดเย็น" class="menu-img" loading="lazy">
+                        <img src="เมนูร้าน/493540617_2527023530970327_8570458719034524791_n.jpg" alt="ปังปิ้งเนยราดโอวัลตินช็อกโกแลต" class="menu-img" loading="lazy">
                     </div>
                     <div class="menu-info">
-                        <h3 class="menu-title" data-i18n="menu_title_7">สตรอว์เบอร์รีนมสดเย็น</h3>
-                        <p class="menu-desc" data-i18n="menu_desc_7">ซอสสตรอว์เบอร์รีเข้มข้นสูตรโฮมเมดที่มีเนื้อผลไม้เน้นๆ เลเยอร์ชั้นล่างสุด ราดทับด้วยนมสดแท้รสจืดเย็นจัด สดชื่นเปรี้ยวหวานลงตัว</p>
+                        <h3 class="menu-title" data-i18n="menu_title_7">ปังปิ้งเนยราดโอวัลตินช็อกโกแลต</h3>
+                        <p class="menu-desc" data-i18n="menu_desc_7">ขนมปังปิ้งเนยชุ่มๆ โรยหน้าด้วยผงโอวัลตินช็อกโกแลตมอลต์แบบเน้นๆ สะใจ ราดทับด้วยซอสช็อกโกแลตแสนอร่อย</p>
                         <div class="menu-footer">
                             <span class="menu-price">55 <span data-i18n="currency">บาท</span></span>
-                            <span class="btn btn-accent btn-sm"><i class="fa-solid fa-plus"></i></span>
+                            <button class="btn btn-accent btn-sm btn-add-cart" aria-label="เพิ่มลงตะกร้า"><i class="fa-solid fa-plus"></i></button>
                         </div>
                     </div>
                 </article>
@@ -203,11 +208,11 @@
                     <!-- Slide 3 -->
                     <div class="carousel-slide">
                         <img src="บรรยากาศในร้าน/492518988_2527277434278270_2006123765050258299_n.jpg" alt="บรรยากาศด้านในร้านตกแต่งด้วยไม้">
-                        <div class="carousel-caption" data-i18n="slide_caption_3">แสงไฟโทนอุ่นชวนให้รู้สึกผ่อนคลาย สบายอารมณ์</div>
+                        <div class="carousel-caption" data-i18n="slide_caption_3">แสงไฟโทนอบอุ่นชวนให้รู้สึกผ่อนคลาย สบายอารมณ์</div>
                     </div>
                     <!-- Slide 4 -->
                     <div class="carousel-slide">
-                        <img src="บรรยากาศในร้าน/492549908_2527277360944944_1235157329857653281_n.jpg" alt="โต๊ะไม้นั่งสบายกับเพื่อฝูง">
+                        <img src="บรรยากาศในร้าน/492549908_2527277360944944_1235157329857653281_n.jpg" alt="โต๊ะไม้นั่งสบายกับเพื่อนฝูง">
                         <div class="carousel-caption" data-i18n="slide_caption_4">พื้นที่กว้างขวาง เหมาะสำหรับการมาจัดตารางอ่านหนังสือหรือนั่งคุยงาน</div>
                     </div>
                     <!-- Slide 5 -->
@@ -334,6 +339,15 @@
                         </div>
                     </div>
 
+                    <!-- Address -->
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-details">
+                            <h4 data-i18n="contact_address_label">ที่อยู่ร้าน</h4>
+                            <p data-i18n="contact_address_desc">123/4 ถนนสุขุมวิท แขวงคลองเตย เขตคลองเตย กรุงเทพมหานคร 10110</p>
+                        </div>
+                    </div>
+
                     <!-- Location/Parking -->
                     <div class="contact-item">
                         <div class="contact-icon"><i class="fa-solid fa-square-parking"></i></div>
@@ -352,14 +366,9 @@
                     </div>
                 </div>
 
-                <!-- Map / Visual Placeholder -->
+                <!-- Map / Real Interactive Google Map -->
                 <div class="contact-map-wrapper">
-                    <div class="map-placeholder">
-                        <div class="map-placeholder-icon"><i class="fa-solid fa-map-location-dot"></i></div>
-                        <h3 data-i18n="map_title">พิกัดร้านเปรมนมสด</h3>
-                        <p data-i18n="map_desc">มาตามกลิ่นหอมของขนมปังเตาถ่านและนมสดแท้ได้เลย! ร้านของเราพร้อมต้อนรับคุณด้วยกลิ่นอายไม้แสนอบอุ่น</p>
-                        <p style="margin-top: 15px; font-size: 0.9rem; opacity: 0.8; font-style: italic;" data-i18n="map_suffix">(Google Maps จำลองเพื่อความสมบูรณ์ในการแสดงผล)</p>
-                    </div>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.7925232700346!2d100.56306631527376!3d13.731006990360777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29f0412eefc7b%3A0xe7f6f1bfd8c9735d!2sSukhumvit%20Rd%2C%20Bangkok!5e0!3m2!1sen!2sth!4v1655000000000!5m2!1sen!2sth" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
             </div>
         </div>
@@ -382,6 +391,35 @@
             <p class="footer-text" data-i18n="footer_copy">&copy; 2026 เปรมนมสด (Prem Fresh Milk). All Rights Reserved.</p>
         </div>
     </footer>
+
+    <!-- Shopping Cart Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3 data-i18n="cart_title">ตะกร้าสินค้าของคุณ</h3>
+            <button class="cart-close-btn" id="cartCloseBtn" aria-label="ปิดตะกร้าสินค้า">&times;</button>
+        </div>
+        <div class="cart-drawer-body" id="cartItemsContainer">
+            <!-- Dynamically populated -->
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-total-section">
+                <span data-i18n="cart_total">ยอดรวมทั้งหมด:</span>
+                <span class="cart-total-price"><span id="cartTotalPrice">0</span> <span data-i18n="currency">บาท</span></span>
+            </div>
+            <button class="btn btn-accent btn-block" id="cartCheckoutBtn" data-i18n="cart_checkout_btn">สั่งซื้อสินค้า</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Success Modal -->
+    <div class="success-modal-overlay" id="successModal">
+        <div class="success-modal-content">
+            <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h3 data-i18n="modal_success_title">สั่งซื้อสินค้าสำเร็จ! 🎉</h3>
+            <p data-i18n="modal_success_desc">ขอบคุณที่เลือกเปรมนมสด นมสดของคุณกำลังเตรียมจัดส่ง</p>
+            <button class="btn btn-primary" id="successCloseBtn" data-i18n="modal_close_btn">ปิดหน้าต่าง</button>
+        </div>
+    </div>
 
     <!-- Custom JavaScript -->
     <script src="app.js"></script>
